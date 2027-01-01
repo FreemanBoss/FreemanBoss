@@ -60,6 +60,15 @@ I speak at community events, mentor early career engineers through HNG, She Code
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+## Top achievements
+
+1. **FOSDEM Accessibility DevRoom accepted talk**, *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*, accepted December 1, 2026, lost slot after email typo missed December 3 confirmation, did not present.
+2. **KCD Nigeria Program Committee Member and speaker**, *From kubectl apply to GitOps Everything* on YouTube, KCD Nigeria Contributor 2026 badge.
+3. **Organizer, Cloud Native Ilorin**, 1000+ members, first physical meetup 100 registrations.
+4. **AWS ABWG All Builders Welcome Grant recipient**, AWS Student Builder Group Technical Lead, AWS Student Community Day UNILORIN 2025 and 2026 speaker.
+5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Shadow for KubeCon Europe 2027.
+6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, SysConf Unconference game winner.
+
 ![GitOps](https://img.shields.io/badge/GitOps-0ea5e9?style=for-the-badge)
 ![Observability](https://img.shields.io/badge/Observability-f97316?style=for-the-badge)
 
