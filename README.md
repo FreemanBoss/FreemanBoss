@@ -133,3 +133,11 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 </div>
 - Selected programs include NVIDIA 6G Developer Program, Andela Kubernetes African Developer Training Program, AWS AI and ML Scholars, Btrust Learn Bitcoin from the Command Line Live Cohort, StegHub DevOps Training Program Scholarship and Microsoft Power Up Program.
 
+
+
+## Speaking engagements
+
+- [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria talk on YouTube.
+- SysConf Unconference game winner, received O'Reilly's *AI Systems Performance Engineering*.
+- AWS Builder Center author and community contributor: [builder.aws.com/community/@freemanboss](https://builder.aws.com/community/@freemanboss).
+- Speaker profile: [Sessionize](https://sessionize.com/habeeb-babasulaiman).
