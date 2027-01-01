@@ -138,9 +138,12 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - Speaker and Technical Team Lead at AWS Student Community Day UNILORIN 2026 on December 12, 2026, with the session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
 - Cloud Native Ilorin first physical meetup on November 28, 2026, *From Attendee to Speaker: Mastering Conference Speaking and CFP Development*, with 100 registrations and 30+ physical attendees.
 - FOSDEM Accessibility DevRoom talk accepted on December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
+- Completed the AWS New Voices programme with certificate and alumni status, Nov 2026.
+- Mentor, CloudHER, Women Innovating in Cloud Africa, Jun to Oct 2026.
 - Tutor for a free 3 day Agentic AI and Automation Training in December 2026.
 - Won the SysConf Unconference game and received O'Reilly's *AI Systems Performance Engineering*.
 - Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with contributions across many repositories shown in the auto updating widgets above.
+- Meshery Hacktoberfest 2025 Contributor and First Design badges.
 - AWS Community Day Volunteer Credential and TestGorilla GitHub assessment at the 76th percentile are listed in my LinkedIn certifications.
 
 
@@ -152,6 +155,11 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer wave" />
 
 </div>
+
+- Selected for the BitKwa Bitcoin Certification Program, Jan 2026.
+- Grade A Laptop and Financial Tech Scholarship, selected among over a thousand submissions, Feb 2025.
+- Ingressive for Good cybersecurity scholarship winner, 2023.
+- The ROOM Fellowship, 2023.
 - Selected programs include NVIDIA 6G Developer Program, Andela Kubernetes African Developer Training Program, AWS AI and ML Scholars, Btrust Learn Bitcoin from the Command Line Live Cohort, StegHub DevOps Training Program Scholarship and Microsoft Power Up Program.
 
 
@@ -174,6 +182,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - AWS Student Community Day UNILORIN 2025 and 2026 speaker. In 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
 - Bitcoin Innovation Hub, January 2025.
 - KCD Nigeria speaker, *From kubectl apply to GitOps Everything*.
+- Speaker, AidFront Youth Global Leadership and SDGs mentorship programme, Certificate of Appreciation, Jul 2026.
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
 - Agentic AI and Automation Training tutor, free 3 day training, December 2026.
 
