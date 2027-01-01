@@ -28,7 +28,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 | Talk | Where |
 | :--- | :--- |
-| [FOSDEM Accessibility DevRoom accepted talk](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)) | Accepted December 1, 2026; slot lost after an email typo missed the December 3 confirmation deadline, so I did not present |
+| ["The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" — FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)) | Accepted December 1, 2026; slot lost after an email typo missed the December 3 confirmation deadline, so I did not present |
 | [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY) | KCD Nigeria 2026, on YouTube |
 | [AWS Student Community Day UNILORIN 2026 session](https://www.linkedin.com/in/habeeb-babasulaiman/) | Technical Team Lead and speaker, on LinkedIn |
 | [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) | On YouTube |
@@ -39,7 +39,7 @@ I organize **Cloud Native Ilorin**, a community of 1000+ members, and I serve on
 
 I am an [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), an **AWS Student Builder Group Technical Lead**, and I have received the **Dan Kohn Scholarship twice**. I also shadow the **Kubernetes Events Team for KubeCon Europe 2027**.
 
-A talk of mine was [accepted for the **FOSDEM Accessibility DevRoom**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)). I lost the slot after a typo in my email address meant I missed the confirmation deadline, so I did not present.
+My talk "The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" was [accepted for the **FOSDEM Accessibility DevRoom**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)). I lost the slot after a typo in my email address meant I missed the confirmation deadline, so I did not present.
 
 I speak at community events, mentor early career engineers through HNG, She Code Africa and WIICA, teach agentic AI, and contribute to open source in the CNCF ecosystem and other large projects. I have also joined the NVIDIA 6G Developer Program.
 
@@ -83,7 +83,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 3. **Organizer/host, Cloud Native Ilorin**, 1000+ members; led introduction/onboarding at first physical meetup *From Attendee to Speaker* ([recording](https://lnkd.in/dMUAEXTS)), hosted Fabrizio and Divine guest sessions.
 4. [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), AWS Student Builder Group Technical Lead, AWS Cloud Club Technical Lead from Jan 2026, [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/).
 5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Project Pavilion/Kiosks Shadow for KubeCon Europe 2027.
-6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) and received O'Reilly *AI Systems Performance Engineering* book as a result of participating and winning ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 
 7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.
 8. **Kwara State Chapter Lead, ATC Africa**, Jan 2026 to Dec 2026.
@@ -145,7 +145,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - [Completed the AWS New Voices programme](https://builder.aws.com/content/3Ld3NYBC1aRYiwmqQPdbf7pHj36) with certificate and alumni status, Nov 2026.
 - Mentor, CloudHER, Women Innovating in Cloud Africa, Jun to Oct 2026.
 - Tutor for a free 3 day SIR ADVOCATE MOVEMENT AI Agent & Automation Training in December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing).
-- [Won the SysConf Unconference game](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+- [Won the SysConf Unconference game](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) and received O'Reilly *AI Systems Performance Engineering* book as a result of participating and winning ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 - Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with 100+ pull requests across CNCF and big-tech open source.
 - Meshery Hacktoberfest 2025 Contributor and First Design badges.
 - AWS Community Day Volunteer Credential and TestGorilla GitHub assessment at the 76th percentile are listed in my [LinkedIn certifications](https://www.linkedin.com/in/habeeb-babasulaiman/).
@@ -167,7 +167,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 </div>
 
 - [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria talk on YouTube.
-- [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+- [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) and received O'Reilly *AI Systems Performance Engineering* book as a result of participating and winning ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 - AWS Builder Center author and community contributor: [builder.aws.com/community/@freemanboss](https://builder.aws.com/community/@freemanboss).
 - Speaker profile: [Sessionize](https://sessionize.com/habeeb-babasulaiman/).
 - [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2025 and 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/). In 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
@@ -179,7 +179,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
 - Tutor, SIR ADVOCATE MOVEMENT AI Agent & Automation Training, free 3 day training, December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing). 
 - DevOps Mentor, SCA Lagos chapter virtual mentorship program, teaching women Linux, AWS, Bash scripting, CI/CD with GitHub Actions and more, using guides I authored.
-- [FOSDEM Accessibility DevRoom accepted talk](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
+- ["The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" — FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
 
 <div align="center">
 
