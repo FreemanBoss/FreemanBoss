@@ -149,3 +149,12 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - Agentic AI and Automation Training tutor, free 3 day training, December 2026.
 
 - FOSDEM Accessibility DevRoom accepted talk, *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
+
+
+<div align="center">
+
+<img src="https://avatars.builderprofile.aws.dev/32KkG08lZwpZvSN5wgLE1DJzJoU.webp" width="520" alt="Habeeb Babasulaiman speaking on stage with a microphone" />
+
+*Habeeb Babasulaiman speaking on stage.*
+
+</div>
