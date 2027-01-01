@@ -88,6 +88,8 @@ I speak at community events, mentor early career engineers through HNG, She Code
 7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.
 8. **Kwara State Chapter Lead, ATC Africa**, Jan 2026 to Dec 2026.
 
+9. [**Complimentary ticket, OpenInfra Summit Europe 2025, Paris-Saclay**](https://summit2025.openinfra.org/new-contributors-at-the-openinfra-summit/) (Oct 2025), in connection with contributor participation in OpenStack Ironic and Bifrost.
+
 ## GitHub in motion
 
 <div align="center">
