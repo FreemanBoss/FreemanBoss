@@ -83,7 +83,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 3. **Organizer/host, Cloud Native Ilorin**, 1000+ members; led introduction/onboarding at first physical meetup *From Attendee to Speaker* ([recording](https://lnkd.in/dMUAEXTS)), hosted Fabrizio and Divine guest sessions.
 4. [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), AWS Student Builder Group Technical Lead, AWS Cloud Club Technical Lead from Jan 2026, [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/).
 5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Project Pavilion/Kiosks Shadow for KubeCon Europe 2027.
-6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) and received O'Reilly *AI Systems Performance Engineering* book as a result of participating and winning ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [Winner of SysConf Unconference game 2026](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/), recognized with technical book prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 
 7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.
 8. **Kwara State Chapter Lead, ATC Africa**, Jan 2026 to Dec 2026.
@@ -145,7 +145,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - [Completed the AWS New Voices programme](https://builder.aws.com/content/3Ld3NYBC1aRYiwmqQPdbf7pHj36) with certificate and alumni status, Nov 2026.
 - Mentor, CloudHER, Women Innovating in Cloud Africa, Jun to Oct 2026.
 - Tutor for a free 3 day SIR ADVOCATE MOVEMENT AI Agent & Automation Training in December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing).
-- [Won the SysConf Unconference game](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) and received O'Reilly *AI Systems Performance Engineering* book as a result of participating and winning ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+- [Winner of SysConf Unconference game 2026](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/), recognized with technical book prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 - Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with 100+ pull requests across CNCF and big-tech open source.
 - Meshery Hacktoberfest 2025 Contributor and First Design badges.
 - AWS Community Day Volunteer Credential and TestGorilla GitHub assessment at the 76th percentile are listed in my [LinkedIn certifications](https://www.linkedin.com/in/habeeb-babasulaiman/).
@@ -167,7 +167,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 </div>
 
 - [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria talk on YouTube.
-- [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) and received O'Reilly *AI Systems Performance Engineering* book as a result of participating and winning ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+- [Winner of SysConf Unconference game 2026](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/), recognized with technical book prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 - AWS Builder Center author and community contributor: [builder.aws.com/community/@freemanboss](https://builder.aws.com/community/@freemanboss).
 - Speaker profile: [Sessionize](https://sessionize.com/habeeb-babasulaiman/).
 - [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2025 and 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/). In 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
