@@ -6,9 +6,23 @@ A few numbers from my work: cloud spend down from $474 to $138, 41,350 requests 
 
 ## Community and recognition
 
-I organise Cloud Native Ilorin, a community of 1000+ members, and I serve on the KCD Nigeria Program Committee. I am an AWS ABWG All Builders Welcome Grant recipient, I have received the Dan Kohn Scholarship twice, and a talk of mine was accepted for the FOSDEM Accessibility DevRoom. I withdrew from FOSDEM because of funding and visa limits, so I did not present.
+I organize Cloud Native Ilorin, a community of 1000+ members, and I serve on the KCD Nigeria Program Committee. My KCD talk, From kubectl apply to GitOps Everything, covered Atlantis, Terraform and Bitbucket Cloud for Route53 DNS changes through pull requests. I am an AWS ABWG All Builders Welcome Grant recipient, an AWS Student Builder Group Technical Lead, and I have received the Dan Kohn Scholarship twice.
+
+A talk of mine was accepted for the FOSDEM Accessibility DevRoom. I lost the slot after a typo in my email address meant I missed the confirmation deadline, so I did not present.
 
 I speak at community events, mentor early career engineers, teach agentic AI, and contribute to open source in the CNCF ecosystem and other large projects.
+
+## Writing
+
+AWS Builder Center: https://builder.aws.com/community/@freemanboss
+
+Medium: https://medium.com/@habeebbabasulaiman_39135
+
+DEV: https://dev.to/habeeb_babasulaiman_fdf9c
+
+Hashnode: https://hashnode.com/@Freeman2234
+
+Selected writing includes my AWS New Voices reflection, a security pipeline that blocks vulnerable Docker images before ECR, Kubernetes Community Days Nigeria lessons, and HNG mentorship notes.
 
 ## What I work with
 
@@ -23,6 +37,8 @@ Backend, platform and AI infrastructure roles, consulting on GitOps and infrastr
 LinkedIn: https://www.linkedin.com/in/habeeb-babasulaiman/
 
 Sessionize: https://sessionize.com/habeeb-babasulaiman
+
+X: https://x.com/iyanda2234
 
 KCD Nigeria Contributor badge: https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3
 
