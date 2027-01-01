@@ -69,26 +69,26 @@ I speak at community events, mentor early career engineers through HNG, She Code
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=FreemanBoss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="170" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=FreemanBoss&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" height="170" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FreemanBoss&theme=tokyonight" width="100%" alt="GitHub profile details, auto updating" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FreemanBoss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="150" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=FreemanBoss&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" height="170" alt="GitHub streak, auto updating" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FreemanBoss&theme=tokyonight" height="170" alt="GitHub stats, auto updating" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FreemanBoss&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f97316&area=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FreemanBoss&theme=tokyonight" height="170" alt="Repositories per language, auto updating" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FreemanBoss&theme=tokyonight" height="170" alt="Most commit language, auto updating" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FreemanBoss&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f97316&area=true" width="100%" alt="Contribution activity graph, auto updating" />
 
 </div>
 
 ## Featured projects
 
-<div align="center">
-
-<a href="https://github.com/FreemanBoss/eks-terraform-jenkins"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=eks-terraform-jenkins&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="eks-terraform-jenkins" /></a>
-<a href="https://github.com/FreemanBoss/monitoring"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=monitoring&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="monitoring" /></a>
-
-<a href="https://github.com/FreemanBoss/CRM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=CRM&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="CRM" /></a>
-<a href="https://github.com/FreemanBoss/gitops-k8s-argo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=gitops-k8s-argo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="gitops-k8s-argo" /></a>
-
-</div>
+| Project | Focus |
+| --- | --- |
+| [zero-downtime-deployment-eks](https://github.com/FreemanBoss/zero-downtime-deployment-eks) | Zero-downtime deployment on Amazon EKS |
+| [eks-monitoring-solution](https://github.com/FreemanBoss/eks-monitoring-solution) | Production-grade monitoring and observability on EKS |
+| [personal_crm](https://github.com/FreemanBoss/personal_crm) | Customer relationship management |
+| [gitops-on-aws-eks-argocd](https://github.com/FreemanBoss/gitops-on-aws-eks-argocd) | GitOps on AWS EKS with Argo CD |
 
 ## Writing
 
