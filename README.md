@@ -87,7 +87,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 | --- | --- |
 | [zero-downtime-deployment-eks](https://github.com/FreemanBoss/zero-downtime-deployment-eks) | Zero-downtime deployment on Amazon EKS |
 | [eks-monitoring-solution](https://github.com/FreemanBoss/eks-monitoring-solution) | Production-grade monitoring and observability on EKS |
-| [personal_crm](https://github.com/FreemanBoss/personal_crm) | Customer relationship management |
+| [aws-container-scanning-pipeline](https://github.com/FreemanBoss/aws-container-scanning-pipeline) | Customer relationship management |
 | [gitops-on-aws-eks-argocd](https://github.com/FreemanBoss/gitops-on-aws-eks-argocd) | GitOps on AWS EKS with Argo CD |
 
 ## Writing
