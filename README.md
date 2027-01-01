@@ -1,29 +1,26 @@
 <div align="center">
 
-# Habeeb Babasulaiman
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Habeeb%20Babasulaiman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20who%20loves%20infrastructure&descAlignY=58&descSize=20" width="100%" alt="Habeeb Babasulaiman" />
 
-### Software Engineer who loves infrastructure
-
-Kubernetes · AWS · GitOps · Platform Engineering · AI Infrastructure
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Kubernetes+%C2%B7+AWS+%C2%B7+GitOps;Platform+Engineering+%C2%B7+AI+Infrastructure;Organizer%2C+Cloud+Native+Ilorin+(1000%2B);KCD+Nigeria+Program+Committee" alt="Typing intro" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habeeb-babasulaiman/)
 [![AWS Builder Center](https://img.shields.io/badge/AWS%20Builder%20Center-Articles-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://builder.aws.com/community/@freemanboss)
 [![Sessionize](https://img.shields.io/badge/Sessionize-Speaker-1AB394?style=for-the-badge)](https://sessionize.com/habeeb-babasulaiman)
 [![X](https://img.shields.io/badge/X-@iyanda2234-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iyanda2234)
+[![Profile Views](https://komarev.com/ghpvc/?username=FreemanBoss&style=for-the-badge&color=0ea5e9&label=Profile+views)](https://github.com/FreemanBoss)
 
 </div>
 
----
-
 I build and run cloud native platforms, mostly around Kubernetes and AWS. I care a lot about automation, reliability, security and cost, and about helping other engineers ship with confidence.
 
-| Result | Detail |
-| --- | --- |
-| Cloud spend | Down from $474 to $138 |
-| Load testing | 41,350 requests with 0 errors |
-| Platform work | 113 Helm charts maintained |
-| Community | Cloud Native Ilorin, 1000+ members |
-| Writing | 20+ technical articles |
+<div align="center">
+
+| Cloud spend | Load testing | Platform work | Community | Writing |
+| :---: | :---: | :---: | :---: | :---: |
+| **$474 to $138** | **41,350 requests, 0 errors** | **113 Helm charts** | **1000+ members** | **20+ articles** |
+
+</div>
 
 ## Community and recognition
 
@@ -37,25 +34,59 @@ I speak at community events, mentor early career engineers through HNG, She Code
 
 ## Credentials
 
-[![KCD Nigeria Contributor 2026](https://img.shields.io/badge/KCD%20Nigeria-Contributor%202026-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3)
-![KCNA](https://img.shields.io/badge/KCNA-Kubernetes%20and%20Cloud%20Native%20Associate-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+<div align="center">
+
+[![KCD Nigeria Contributor 2026](https://img.shields.io/badge/KCD%20Nigeria-Contributor%202026-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3)
+![KCNA](https://img.shields.io/badge/KCNA-Kubernetes%20and%20Cloud%20Native%20Associate-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
 ![LFS250](https://img.shields.io/badge/LFS250-Kubernetes%20Essentials-003778?style=flat-square)
 ![LFC102](https://img.shields.io/badge/LFC102-Cloud%20Native%20Essentials-003778?style=flat-square)
+[![AWS Educate ML Foundations](https://img.shields.io/badge/AWS%20Educate-Machine%20Learning%20Foundations-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/14d69d99-26f4-4339-8675-13f854d7a071)
+[![AWS Educate Cloud 101](https://img.shields.io/badge/AWS%20Educate-Introduction%20to%20Cloud%20101-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/a16e38c7-b7aa-49dc-95f9-8774208b38b5)
+[![AWS Educate Compute](https://img.shields.io/badge/AWS%20Educate-Getting%20Started%20with%20Compute-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/86da481d-6805-4cc0-8a5e-923ec8ea990b)
+[![AWS Educate Storage](https://img.shields.io/badge/AWS%20Educate-Getting%20Started%20with%20Storage-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/663f50ee-facb-410b-9b48-ab99173d3a0d)
+
+</div>
 
 ## Stack
 
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=kubernetes,aws,terraform,docker,python,go,ts,linux,git,githubactions,prometheus,grafana&perline=6" alt="Stack icons" />
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![GitOps](https://img.shields.io/badge/GitOps-0ea5e9?style=for-the-badge)
+![Observability](https://img.shields.io/badge/Observability-f97316?style=for-the-badge)
+
+</div>
+
+## GitHub in motion
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=FreemanBoss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="170" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=FreemanBoss&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" height="170" alt="GitHub streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FreemanBoss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="150" alt="Top languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FreemanBoss&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f97316&area=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+## Featured projects
+
+<div align="center">
+
+<a href="https://github.com/FreemanBoss/eks-terraform-jenkins"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=eks-terraform-jenkins&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="eks-terraform-jenkins" /></a>
+<a href="https://github.com/FreemanBoss/monitoring"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=monitoring&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="monitoring" /></a>
+
+<a href="https://github.com/FreemanBoss/CRM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=CRM&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="CRM" /></a>
+<a href="https://github.com/FreemanBoss/gitops-k8s-argo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=FreemanBoss&repo=gitops-k8s-argo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="gitops-k8s-argo" /></a>
 
 </div>
 
@@ -76,5 +107,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 <div align="center">
 
 **English · Arabic · Yoruba**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer wave" />
 
 </div>
