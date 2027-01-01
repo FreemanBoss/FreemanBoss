@@ -175,7 +175,8 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - Bitcoin Innovation Hub, January 2025.
 - Speaker, [AidFront Youth Mentorship Program](https://www.linkedin.com/company/aidfront-youth), global leadership and UN SDGs, Certificate of Appreciation Jul 2026 ([programme close](https://www.linkedin.com/posts/aidfront-youth_aidfrontyouth-mentorshipprogram-youthleadership-activity-7482857786503245824-m4gL)); volunteering Apr to Jul 2026.
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
-- Tutor, SIR ADVOCATE MOVEMENT AI Agent & Automation Training, free 3 day training, December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing). Teaching and mentoring with She Code Africa.
+- Tutor, SIR ADVOCATE MOVEMENT AI Agent & Automation Training, free 3 day training, December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing). 
+- DevOps Mentor, SCA Lagos chapter, teaching Bash scripting and CI/CD with GitHub Actions using guides I authored.
 - [FOSDEM Accessibility DevRoom accepted talk](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
 
 <div align="center">
