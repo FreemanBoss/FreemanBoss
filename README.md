@@ -6,7 +6,7 @@ A few numbers from my work: cloud spend down from $474 to $138, 41,350 requests 
 
 ## Community and recognition
 
-I organize Cloud Native Ilorin, a community of 1000+ members, and I serve on the KCD Nigeria Program Committee. My KCD talk, From kubectl apply to GitOps Everything, covered Atlantis, Terraform and Bitbucket Cloud for Route53 DNS changes through pull requests. I am an AWS ABWG All Builders Welcome Grant recipient, an AWS Student Builder Group Technical Lead, and I have received the Dan Kohn Scholarship twice.
+I organize Cloud Native Ilorin, a community of 1000+ members, and I serve on the KCD Nigeria Program Committee. My KCD talk, From kubectl apply to GitOps Everything, covered Atlantis, Terraform and Bitbucket Cloud for Route53 DNS changes through pull requests. I am an AWS ABWG All Builders Welcome Grant recipient, an AWS Student Builder Group Technical Lead, and I have received the Dan Kohn Scholarship twice. I also shadow the Kubernetes Events Team for KubeCon Europe 2027.
 
 A talk of mine was accepted for the FOSDEM Accessibility DevRoom. I lost the slot after a typo in my email address meant I missed the confirmation deadline, so I did not present.
 
