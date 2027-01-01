@@ -14,14 +14,14 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 ## Talk approvals
 
-- [FOSDEM Accessibility DevRoom accepted talk](https://fosdem.org/2027/schedule/track/accessibility/): *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026; I did not present after a typo in my email address meant I missed the confirmation deadline.
+- [FOSDEM Accessibility DevRoom accepted talk](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/): *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026; I did not present after a typo in my email address meant I missed the confirmation deadline.
 - [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria 2026, on YouTube.
 - [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc), on YouTube.
 - [AWS Student Community Day UNILORIN 2026 session](https://www.linkedin.com/in/habeeb-babasulaiman/), Technical Team Lead and speaker.
 
 ## Top achievements
 
-1. [**FOSDEM Accessibility DevRoom accepted talk**](https://fosdem.org/2027/schedule/track/accessibility/), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*.
+1. [**FOSDEM Accessibility DevRoom accepted talk**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*.
 2. [**KCD Nigeria Program Committee Member and speaker**](https://www.youtube.com/watch?v=k_4FGQQByDY), *From kubectl apply to GitOps Everything*; [KCD Nigeria Contributor badge](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3).
 3. **Organizer, Cloud Native Ilorin**, 1000+ members, first physical meetup with 100 registrations.
 4. **AWS ABWG All Builders Welcome Grant recipient** and AWS Student Builder Group Technical Lead; [AWS Student Community Day Ilorin 2025 speaker](https://www.youtube.com/watch?v=PDVN2BUeYVc).
@@ -32,7 +32,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 - [Speaker and Technical Team Lead at AWS Student Community Day UNILORIN 2026](https://www.linkedin.com/in/habeeb-babasulaiman/), December 12, 2026.
 - Cloud Native Ilorin first physical meetup, November 28, 2026: *From Attendee to Speaker: Mastering the Art of Sharing Your Knowledge*.
-- [FOSDEM Accessibility DevRoom talk accepted](https://fosdem.org/2027/schedule/track/accessibility/) on December 1, 2026, one of the earlier seven talks on the schedule.
+- [FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) on December 1, 2026, one of the earlier seven talks on the schedule.
 - [Completed the AWS New Voices programme](https://builder.aws.com/content/3Ld3NYBC1aRYiwmqQPdbf7pHj36) with certificate and alumni status, Nov 2026.
 - [KCD Nigeria 2026 speaker](https://www.youtube.com/watch?v=k_4FGQQByDY) and [contributor](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3); KCD Nigeria Program Committee Member.
 - [AWS Community Builder](https://builder.aws.com/community/@freemanboss) and [author of 25+ articles](https://builder.aws.com/community/@freemanboss).
@@ -55,7 +55,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 </div>
 
 - [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria 2026.
-- [FOSDEM Accessibility DevRoom accepted talk](https://fosdem.org/2027/schedule/track/accessibility/), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*.
+- [FOSDEM Accessibility DevRoom accepted talk](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*.
 - [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc).
 - [AWS Student Community Day UNILORIN 2025 and 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/); in 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
 - Speaker profile: [Sessionize](https://sessionize.com/habeeb-babasulaiman/).
