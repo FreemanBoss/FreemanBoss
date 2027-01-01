@@ -37,7 +37,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 I organize **Cloud Native Ilorin**, a community of 1000+ members, and I serve on the **KCD Nigeria Program Committee**. My KCD talk, [*From kubectl apply to GitOps Everything*](https://www.youtube.com/watch?v=k_4FGQQByDY), covered Atlantis, Terraform and Bitbucket Cloud for Route53 DNS changes through pull requests.
 
-I am an **AWS ABWG All Builders Welcome Grant recipient**, an **AWS Student Builder Group Technical Lead**, and I have received the **Dan Kohn Scholarship twice**. I also shadow the **Kubernetes Events Team for KubeCon Europe 2027**.
+I am an [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), an **AWS Student Builder Group Technical Lead**, and I have received the **Dan Kohn Scholarship twice**. I also shadow the **Kubernetes Events Team for KubeCon Europe 2027**.
 
 A talk of mine was [accepted for the **FOSDEM Accessibility DevRoom**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)). I lost the slot after a typo in my email address meant I missed the confirmation deadline, so I did not present.
 
@@ -81,7 +81,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 1. [**FOSDEM Accessibility DevRoom accepted talk**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*, accepted December 1, 2026, lost slot after email typo missed December 3 confirmation, did not present.
 2. **KCD Nigeria Program Committee Member and speaker**, [*From kubectl apply to GitOps Everything*](https://www.youtube.com/watch?v=k_4FGQQByDY) on YouTube, [KCD Nigeria Contributor 2026 badge](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3).
 3. **Organizer, Cloud Native Ilorin**, 1000+ members, first physical meetup 100 registrations.
-4. **AWS ABWG All Builders Welcome Grant recipient**, AWS Student Builder Group Technical Lead, AWS Cloud Club Technical Lead from Jan 2026, [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/).
+4. [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), AWS Student Builder Group Technical Lead, AWS Cloud Club Technical Lead from Jan 2026, [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/).
 5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Shadow for KubeCon Europe 2027.
 6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, SysConf Unconference game winner.
 
@@ -120,7 +120,7 @@ Selected writing, exact titles:
 - *Automated Container Security: Building a Shift-Left Vulnerability Scanning Pipeline with Amazon ECR and Inspector v2*
 - *End-to-End GitOps on AWS: Implementing a Production-Grade Pipeline with EKS, ArgoCD, and Terraform*
 
-Find more on [AWS Builder Center](https://builder.aws.com/community/@freemanboss), [Medium](https://medium.com/@habeebbabasulaiman_39135), [DEV](https://dev.to/habeeb_babasulaiman_fdf9c) and [Hashnode](https://hashnode.com/@Freeman2234).
+Also: [AWS All Builders Welcome Grant 2026: Your Ticket to re:Invent, Your Launchpad to Bigger Things](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things). Find more on [AWS Builder Center](https://builder.aws.com/community/@freemanboss), [Medium](https://medium.com/@habeebbabasulaiman_39135), [DEV](https://dev.to/habeeb_babasulaiman_fdf9c) and [Hashnode](https://hashnode.com/@Freeman2234).
 
 ## Open to
 
@@ -141,7 +141,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - Mentor, CloudHER, Women Innovating in Cloud Africa, Jun to Oct 2026.
 - Tutor for a free 3 day SIR ADVOCATE MOVEMENT AI Agent & Automation Training in December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing).
 - Won the SysConf Unconference game and received O'Reilly's *AI Systems Performance Engineering*.
-- Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with contributions across many repositories shown in the auto updating widgets above.
+- Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with 100+ pull requests across CNCF and big-tech open source.
 - Meshery Hacktoberfest 2025 Contributor and First Design badges.
 - AWS Community Day Volunteer Credential and TestGorilla GitHub assessment at the 76th percentile are listed in my [LinkedIn certifications](https://www.linkedin.com/in/habeeb-babasulaiman/).
 - Hacktoberfest 2026 Completionist and Hacktoberfest 2026 Challenge Completion badges from DEV Community, earned October 2026.
