@@ -147,3 +147,5 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - KCD Nigeria speaker, *From kubectl apply to GitOps Everything*.
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
 - Agentic AI and Automation Training tutor, free 3 day training, December 2026.
+
+- FOSDEM Accessibility DevRoom accepted talk, *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
