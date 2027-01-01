@@ -146,6 +146,14 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 
 ## Speaking engagements
 
+<div align="center">
+
+<img src="https://avatars.builderprofile.aws.dev/32KkG08lZwpZvSN5wgLE1DJzJoU.webp" width="520" alt="Habeeb Babasulaiman speaking on stage with a microphone" />
+
+*Habeeb Babasulaiman speaking on stage.*
+
+</div>
+
 - [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria talk on YouTube.
 - SysConf Unconference game winner, received O'Reilly's *AI Systems Performance Engineering*.
 - AWS Builder Center author and community contributor: [builder.aws.com/community/@freemanboss](https://builder.aws.com/community/@freemanboss).
@@ -160,12 +168,5 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - FOSDEM Accessibility DevRoom accepted talk, *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
 
 
-<div align="center">
-
-<img src="https://avatars.builderprofile.aws.dev/32KkG08lZwpZvSN5wgLE1DJzJoU.webp" width="520" alt="Habeeb Babasulaiman speaking on stage with a microphone" />
-
-*Habeeb Babasulaiman speaking on stage.*
-
-</div>
 
 -  [FOSDEM 2027 Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/), [AWS Student Community Day Ilorin 2025 on YouTube](https://www.youtube.com/watch?v=PDVN2BUeYVc), [LinkedIn profile and 2026 video posts](https://www.linkedin.com/in/habeeb-babasulaiman/).
