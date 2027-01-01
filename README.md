@@ -148,9 +148,9 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 
 <div align="center">
 
-<img src="https://avatars.builderprofile.aws.dev/32KkG08lZwpZvSN5wgLE1DJzJoU.webp" width="520" alt="Habeeb Babasulaiman speaking on stage with a microphone" />
+<img src="assets/kcd-nigeria-2026-speaking.jpg" width="520" alt="Habeeb Babasulaiman speaking at KCD Nigeria 2026" />
 
-*Habeeb Babasulaiman speaking on stage.*
+*Speaking at KCD Nigeria 2026, From kubectl apply to GitOps Everything.*
 
 </div>
 
