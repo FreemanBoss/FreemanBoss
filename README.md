@@ -37,7 +37,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 I organize **Cloud Native Ilorin**, a community of 1000+ members, and I serve on the **KCD Nigeria Program Committee**. My KCD talk, [*From kubectl apply to GitOps Everything*](https://www.youtube.com/watch?v=k_4FGQQByDY), covered Atlantis, Terraform and Bitbucket Cloud for Route53 DNS changes through pull requests.
 
-I am an [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), an **AWS Student Builder Group Technical Lead**, and I have received the **Dan Kohn Scholarship twice**. I also shadow the **Kubernetes Events Team for KubeCon Europe 2027**.
+I am an [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), an **AWS Student Builder Group Technical Lead**, and I have received the **Dan Kohn Scholarship twice**. I also shadow the **Kubernetes Events Team for KubeCon + CloudNativeCon Europe 2027**.
 
 A talk of mine was [accepted for the **FOSDEM Accessibility DevRoom**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)). I lost the slot after a typo in my email address meant I missed the confirmation deadline, so I did not present.
 
@@ -82,7 +82,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 2. **KCD Nigeria Program Committee Member and speaker**, [*From kubectl apply to GitOps Everything*](https://www.youtube.com/watch?v=k_4FGQQByDY) on YouTube, [KCD Nigeria Contributor 2026 badge](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3).
 3. **Organizer/host, Cloud Native Ilorin**, 1000+ members; led introduction/onboarding at first physical meetup *From Attendee to Speaker* ([recording](https://lnkd.in/dMUAEXTS)), hosted Fabrizio and Divine guest sessions.
 4. [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), AWS Student Builder Group Technical Lead, AWS Cloud Club Technical Lead from Jan 2026, [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/).
-5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Project Pavilion/Kiosks Shadow for KubeCon Europe 2027 since December 2026.
+5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Project Pavilion/Kiosks Shadow for KubeCon + CloudNativeCon Europe 2027.
 6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 
 7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.
