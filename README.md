@@ -28,7 +28,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 | Talk | Where |
 | :--- | :--- |
-| ["The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" — FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)) | Talk accepted |
+| ["The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" — FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) | Talk accepted |
 | [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY) | KCD Nigeria 2026, on YouTube |
 | [AWS Student Community Day UNILORIN 2026 session](https://www.linkedin.com/in/habeeb-babasulaiman/) | Technical Team Lead and speaker, on LinkedIn |
 | [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) | On YouTube |
@@ -179,7 +179,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
 - Tutor, SIR ADVOCATE MOVEMENT AI Agent & Automation Training, free 3 day training, December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing). 
 - DevOps Mentor, SCA Lagos chapter virtual mentorship program, teaching women Linux, AWS, Bash scripting, CI/CD with GitHub Actions and more, using guides I authored.
-- ["The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" — FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/) · [Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*. Accepted December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
+- ["The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review" — FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*.
 
 <div align="center">
 
