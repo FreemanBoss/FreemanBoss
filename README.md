@@ -168,4 +168,4 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 
 </div>
 
-- Evidence: [FOSDEM 2027 Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/), [AWS Student Community Day Ilorin 2025 on YouTube](https://www.youtube.com/watch?v=PDVN2BUeYVc), [LinkedIn profile and 2026 video posts](https://www.linkedin.com/in/habeeb-babasulaiman/).
+-  [FOSDEM 2027 Accessibility track](https://fosdem.org/2027/schedule/track/accessibility/), [AWS Student Community Day Ilorin 2025 on YouTube](https://www.youtube.com/watch?v=PDVN2BUeYVc), [LinkedIn profile and 2026 video posts](https://www.linkedin.com/in/habeeb-babasulaiman/).
