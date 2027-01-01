@@ -20,7 +20,7 @@ I build and run cloud native platforms, mostly around Kubernetes and AWS. I care
 
 | Cloud spend | Load testing | Platform work | Community | Writing |
 | :---: | :---: | :---: | :---: | :---: |
-| **$474 to $138** | **41,350 requests, 0 errors** | **113 Helm charts** | **1000+ members** | **20+ articles** |
+| **$474 to $138** | **41,350 requests, 0 errors** | **113 Helm charts** | **1000+ members** | **25+ articles** |
 
 </div>
 
@@ -106,7 +106,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 | --- | --- |
 | [zero-downtime-deployment-eks](https://github.com/FreemanBoss/zero-downtime-deployment-eks) | Zero-downtime deployment on Amazon EKS |
 | [eks-monitoring-solution](https://github.com/FreemanBoss/eks-monitoring-solution) | Production-grade monitoring and observability on EKS |
-| [aws-container-scanning-pipeline](https://github.com/FreemanBoss/aws-container-scanning-pipeline) | Shift-left container vulnerability scanning pipeline with Amazon ECR and Inspector v2 |
+| [aws-container-scanning](https://github.com/FreemanBoss/aws-container-scanning) | Shift-left container vulnerability scanning pipeline with Amazon ECR and Inspector v2 |
 | [gitops-on-aws-eks-argocd](https://github.com/FreemanBoss/gitops-on-aws-eks-argocd) | GitOps on AWS EKS with Argo CD |
 | [eks-incident-recovery](https://github.com/FreemanBoss/eks-incident-recovery) | Production-grade EKS incident recovery infrastructure with self-healing pods and PodDisruptionBudgets |
 | [meydan](https://github.com/FreemanBoss/meydan) | Bilingual Arabic practice studio for professional communication with local open-weight AI |
@@ -129,7 +129,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 
 **English · Arabic · Yoruba**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer wave" />
+
 
 </div>
 
@@ -157,7 +157,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 </div>
 
 - Selected for the BitKwa Bitcoin Certification Program, Jan 2026.
-- Grade A Laptop and Financial Tech Scholarship, selected among over a thousand submissions, Feb 2025.
+- Grade A Laptop and Financial Tech Scholarship (AltSchool Africa), selected among over a thousand submissions, Feb 2025.
 - Ingressive for Good cybersecurity scholarship winner, 2023.
 - The ROOM Fellowship, 2023.
 - Selected programs include NVIDIA 6G Developer Program, Andela Kubernetes African Developer Training Program, AWS AI and ML Scholars, Btrust Learn Bitcoin from the Command Line Live Cohort, StegHub DevOps Training Program Scholarship and Microsoft Power Up Program.
@@ -181,7 +181,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 
 - AWS Student Community Day UNILORIN 2025 and 2026 speaker. In 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
 - Bitcoin Innovation Hub, January 2025.
-- KCD Nigeria speaker, *From kubectl apply to GitOps Everything*.
+
 - Speaker, AidFront Youth Global Leadership and SDGs mentorship programme, Certificate of Appreciation, Jul 2026.
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
 - Agentic AI and Automation Training tutor, free 3 day training, December 2026.
