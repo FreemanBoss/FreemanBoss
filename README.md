@@ -122,3 +122,5 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with contributions across many repositories shown in the auto updating widgets above.
 - AWS Community Day Volunteer Credential and TestGorilla GitHub assessment at the 76th percentile are listed in my LinkedIn certifications.
 
+
+- Hacktoberfest 2026 Completionist and Hacktoberfest 2026 Challenge Completion badges from DEV Community, earned October 2026.
