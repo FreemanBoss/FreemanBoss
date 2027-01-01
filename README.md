@@ -80,10 +80,12 @@ I speak at community events, mentor early career engineers through HNG, She Code
 
 1. [**FOSDEM Accessibility DevRoom accepted talk**](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)), *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*, accepted December 1, 2026, lost slot after email typo missed December 3 confirmation, did not present.
 2. **KCD Nigeria Program Committee Member and speaker**, [*From kubectl apply to GitOps Everything*](https://www.youtube.com/watch?v=k_4FGQQByDY) on YouTube, [KCD Nigeria Contributor 2026 badge](https://www.credly.com/badges/0574dc8a-fbac-4a1d-87d8-066360a5a0d3).
-3. **Organizer, Cloud Native Ilorin**, 1000+ members, first physical meetup 100 registrations.
+3. **Organizer/host, Cloud Native Ilorin**, 1000+ members; led introduction/onboarding at first physical meetup *From Attendee to Speaker* ([recording](https://lnkd.in/dMUAEXTS)), hosted Fabrizio and Divine guest sessions.
 4. [**AWS ABWG All Builders Welcome Grant recipient**](https://builder.aws.com/content/3FFeBT0xkoTrC7M94Jjxq3kIPTy/aws-all-builders-welcome-grant-2026-your-ticket-to-reinvent-your-launchpad-to-bigger-things), AWS Student Builder Group Technical Lead, AWS Cloud Club Technical Lead from Jan 2026, [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/).
 5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Shadow for KubeCon Europe 2027.
-6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, SysConf Unconference game winner.
+6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
+
+7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.  8. **ATC Africa Kwara State Lead**, Jan 2026 to Dec 2026.
 
 ## GitHub in motion
 
@@ -135,12 +137,12 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 ## Verified highlights
 
 - [Speaker and Technical Team Lead at AWS Student Community Day UNILORIN 2026](https://www.linkedin.com/in/habeeb-babasulaiman/) on December 12, 2026, with the session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
-- Cloud Native Ilorin first physical meetup on November 28, 2026, *From Attendee to Speaker: Mastering Conference Speaking and CFP Development*, with 100 registrations and 30+ physical attendees.
+- Organizer/host, Cloud Native Ilorin first physical meetup on November 28, 2026, *From Attendee to Speaker*; led introduction/onboarding and hosted Fabrizio and Divine guest sessions ([recording](https://lnkd.in/dMUAEXTS)), 100 registrations and 30+ physical attendees.
 - [FOSDEM Accessibility DevRoom talk accepted](https://staging.fosdem.org/2027/schedule/event/fosdem-2027-12788-the-door-was-open-but-could-everyone-enter-auditing-accessibility-from-the-linux-terminal-to-open-source-code-review/) ([staging speaker page](https://staging.fosdem.org/2027/schedule/speaker/jvzaj9/)) on December 1, 2026, one of the earlier seven talks on the schedule. I lost the slot after a typo in my email address meant I missed the December 3 confirmation deadline, so I did not present.
 - [Completed the AWS New Voices programme](https://builder.aws.com/content/3Ld3NYBC1aRYiwmqQPdbf7pHj36) with certificate and alumni status, Nov 2026.
 - Mentor, CloudHER, Women Innovating in Cloud Africa, Jun to Oct 2026.
 - Tutor for a free 3 day SIR ADVOCATE MOVEMENT AI Agent & Automation Training in December 2026: [training recordings](https://drive.google.com/drive/folders/1APOeBpeAZC9kcGVdH43_bEcgBWq7TZSd?usp=sharing).
-- Won the SysConf Unconference game and received O'Reilly's *AI Systems Performance Engineering*.
+- [Won the SysConf Unconference game](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 - Open source contributor to OpenStack, Meshery, Layer5 and CNCF ecosystem projects, with 100+ pull requests across CNCF and big-tech open source.
 - Meshery Hacktoberfest 2025 Contributor and First Design badges.
 - AWS Community Day Volunteer Credential and TestGorilla GitHub assessment at the 76th percentile are listed in my [LinkedIn certifications](https://www.linkedin.com/in/habeeb-babasulaiman/).
@@ -149,7 +151,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - Grade A Laptop and Financial Tech Scholarship (AltSchool Africa), selected among over a thousand submissions, Feb 2025.
 - Ingressive for Good cybersecurity scholarship winner, 2023.
 - The ROOM Fellowship, 2023.
-- Selected programs include NVIDIA 6G Developer Program, Andela Kubernetes African Developer Training Program, AWS AI and ML Scholars, Btrust Learn Bitcoin from the Command Line Live Cohort, StegHub DevOps Training Program Scholarship and Microsoft Power Up Program. Linux Foundation registration scholarship for Open Source Summit + Embedded Linux Conference North America 2026, complimentary registration, Apr 2026. Freelance Coalition for Developing Countries member, approved Sep 2025, with FCDC Mentorship pairing in 2026. AWS Educate Introduction to Generative AI and Getting Started with Networking, May 2025.
+- Selected programs include NVIDIA 6G Developer Program, Andela Kubernetes African Developer Training Program, AWS AI and ML Scholars, Btrust Learn Bitcoin from the Command Line Live Cohort, StegHub DevOps Training Program Scholarship and Microsoft Power Up Program. Linux Foundation registration scholarship for Open Source Summit + Embedded Linux Conference North America 2026, complimentary registration, Apr 2026. Freelance Coalition for Developing Countries member, approved Sep 2025; FCDC Mentorship mentee mentored by Roxana Stingu on positioning, client communication, and international clients. AWS Educate Introduction to Generative AI and Getting Started with Networking, May 2025.
 
 ## Speaking engagements
 
@@ -162,10 +164,13 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 </div>
 
 - [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY), KCD Nigeria talk on YouTube.
-- SysConf Unconference game winner, received O'Reilly's *AI Systems Performance Engineering*.
+- [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 - AWS Builder Center author and community contributor: [builder.aws.com/community/@freemanboss](https://builder.aws.com/community/@freemanboss).
 - Speaker profile: [Sessionize](https://sessionize.com/habeeb-babasulaiman/).
 - [AWS Student Community Day Ilorin 2025](https://www.youtube.com/watch?v=PDVN2BUeYVc) and [UNILORIN 2025 and 2026 speaker](https://www.linkedin.com/in/habeeb-babasulaiman/). In 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
+- Speaker/host, *Open Source 101*, Hacktoberfest 2025, ALX Nigeria, October 1, 2025.
+- Organizer/host, Cloud Native Ilorin first physical meetup *From Attendee to Speaker*; led introduction/onboarding, hosted Fabrizio and Divine guest sessions ([recording](https://lnkd.in/dMUAEXTS)).
+- Spoke briefly on stage at BitKwa Bitcoin community, Ilorin, sharing what I do and my interests and answering a question ([X post](https://x.com/iyanda2234/status/1929210654320930983)).
 - Bitcoin Innovation Hub, January 2025.
 - Speaker, [AidFront Youth Mentorship Program](https://www.linkedin.com/company/aidfront-youth), global leadership and UN SDGs, Certificate of Appreciation Jul 2026 ([programme close](https://www.linkedin.com/posts/aidfront-youth_aidfrontyouth-mentorshipprogram-youthleadership-activity-7482857786503245824-m4gL)); volunteering Apr to Jul 2026.
 - AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
