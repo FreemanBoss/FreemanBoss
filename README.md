@@ -94,7 +94,7 @@ I speak at community events, mentor early career engineers through HNG, She Code
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FreemanBoss&theme=tokyonight" width="100%" alt="GitHub profile details, auto updating" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FreemanBoss&theme=tokyonight&utcOffset=1" alt="GitHub productive time" />
 
 <img src="https://streak-stats.demolab.com?user=FreemanBoss&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" height="170" alt="GitHub streak, auto updating" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FreemanBoss&theme=tokyonight" height="170" alt="GitHub stats, auto updating" />
