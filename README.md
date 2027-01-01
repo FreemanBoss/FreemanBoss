@@ -14,6 +14,8 @@
 
 I build and run cloud native platforms, mostly around Kubernetes and AWS. I care a lot about automation, reliability, security and cost, and about helping other engineers ship with confidence.
 
+**Open to:** backend, platform and AI infrastructure roles · consulting · mentorship · agentic AI training.
+
 <div align="center">
 
 | Cloud spend | Load testing | Platform work | Community | Writing |
@@ -60,6 +62,14 @@ I speak at community events, mentor early career engineers through HNG, She Code
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+## Featured talks
+
+| Talk | Where |
+| :--- | :--- |
+| [From kubectl apply to GitOps Everything](https://www.youtube.com/watch?v=k_4FGQQByDY) | KCD Nigeria 2026, on YouTube |
+| [AWS Student Community Day UNILORIN 2026 session](https://www.linkedin.com/in/habeeb-babasulaiman/) | Technical Team Lead and speaker, on LinkedIn |
+| [FOSDEM Accessibility DevRoom accepted talk](https://fosdem.org/2027/schedule/track/accessibility/) | Accepted talk, FOSDEM 2027 Accessibility track |
+
 ## Top achievements
 
 1. **FOSDEM Accessibility DevRoom accepted talk**, *The Door Was Open, But Could Everyone Enter? Auditing Accessibility from the Linux Terminal to Open-Source Code Review*, accepted December 1, 2026, lost slot after email typo missed December 3 confirmation, did not present.
@@ -96,8 +106,10 @@ I speak at community events, mentor early career engineers through HNG, She Code
 | --- | --- |
 | [zero-downtime-deployment-eks](https://github.com/FreemanBoss/zero-downtime-deployment-eks) | Zero-downtime deployment on Amazon EKS |
 | [eks-monitoring-solution](https://github.com/FreemanBoss/eks-monitoring-solution) | Production-grade monitoring and observability on EKS |
-| [aws-container-scanning-pipeline](https://github.com/FreemanBoss/aws-container-scanning-pipeline) | Customer relationship management |
+| [aws-container-scanning-pipeline](https://github.com/FreemanBoss/aws-container-scanning-pipeline) | Shift-left container vulnerability scanning pipeline with Amazon ECR and Inspector v2 |
 | [gitops-on-aws-eks-argocd](https://github.com/FreemanBoss/gitops-on-aws-eks-argocd) | GitOps on AWS EKS with Argo CD |
+| [eks-incident-recovery](https://github.com/FreemanBoss/eks-incident-recovery) | Production-grade EKS incident recovery infrastructure with self-healing pods and PodDisruptionBudgets |
+| [meydan](https://github.com/FreemanBoss/meydan) | Bilingual Arabic practice studio for professional communication with local open-weight AI |
 
 ## Writing
 
