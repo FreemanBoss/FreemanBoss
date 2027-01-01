@@ -85,7 +85,8 @@ I speak at community events, mentor early career engineers through HNG, She Code
 5. **Dan Kohn Scholarship twice**, Kubernetes Events Team Shadow for KubeCon Europe 2027.
 6. **Hacktoberfest 2026 Completionist**, KCNA, AWS Certified Cloud Practitioner, [SysConf Unconference game winner](https://www.linkedin.com/feed/update/urn:li:activity:7512480554726903808/) with 50% of the final poll; prize O'Reilly *AI Systems Performance Engineering* ([book post](https://www.linkedin.com/feed/update/urn:li:activity:7540335508757856256/)).
 
-7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.  8. **ATC Africa Kwara State Lead**, Jan 2026 to Dec 2026.
+7. [**FCDC Mentorship mentee**](https://www.linkedin.com/posts/habeeb-babasulaiman_mentorship-fcdc-freelancing-activity-7473257383994093568-VhCj), mentored by Roxana Stingu on positioning, client communication, and international clients.
+8. **Kwara State Chapter Lead, ATC Africa**, Jan 2026 to Dec 2026.
 
 ## GitHub in motion
 
