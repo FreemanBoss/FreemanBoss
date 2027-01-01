@@ -141,3 +141,9 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 - SysConf Unconference game winner, received O'Reilly's *AI Systems Performance Engineering*.
 - AWS Builder Center author and community contributor: [builder.aws.com/community/@freemanboss](https://builder.aws.com/community/@freemanboss).
 - Speaker profile: [Sessionize](https://sessionize.com/habeeb-babasulaiman).
+
+- AWS Student Community Day UNILORIN 2025 and 2026 speaker. In 2026, Technical Team Lead and session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
+- Bitcoin Innovation Hub, January 2025.
+- KCD Nigeria speaker, *From kubectl apply to GitOps Everything*.
+- AWS Cloud Security User Group West Africa, speaker on decoupled architectures, April 29, 2026.
+- Agentic AI and Automation Training tutor, free 3 day training, December 2026.
