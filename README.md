@@ -22,7 +22,7 @@ DEV: https://dev.to/habeeb_babasulaiman_fdf9c
 
 Hashnode: https://hashnode.com/@Freeman2234
 
-Selected writing includes my AWS New Voices reflection, a security pipeline that blocks vulnerable Docker images before ECR, Kubernetes Community Days Nigeria lessons, and HNG mentorship notes.
+Selected writing: From Building Things to Telling Their Stories: My AWS New Voices Journey and the KCD Nigeria 2026 Experience; Automated Container Security: Building a Shift-Left Vulnerability Scanning Pipeline with Amazon ECR and Inspector v2; End-to-End GitOps on AWS: Implementing a Production-Grade Pipeline with EKS, ArgoCD, and Terraform.
 
 ## What I work with
 
