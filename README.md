@@ -111,6 +111,7 @@ Backend, platform and AI infrastructure roles. Consulting on GitOps and infrastr
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer wave" />
 
 </div>
+
 ## Verified highlights
 
 - Speaker and Technical Team Lead at AWS Student Community Day UNILORIN 2026 on December 12, 2026, with the session *Do Not Underestimate Yourself: Actionable Pathways into Opportunities, Impact and a Career in the AWS Ecosystem*.
