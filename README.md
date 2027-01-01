@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Habeeb%20Babasulaiman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20who%20loves%20infrastructure&descAlignY=58&descSize=20" width="100%" alt="Habeeb Babasulaiman" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Habeeb%20Babasulaiman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20and%20DevOps%20Engineer%20who%20loves%20infrastructure&descAlignY=58&descSize=20" width="100%" alt="Habeeb Babasulaiman" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Kubernetes+%C2%B7+AWS+%C2%B7+GitOps;Platform+Engineering+%C2%B7+AI+Infrastructure;Organizer%2C+Cloud+Native+Ilorin+(1000%2B);KCD+Nigeria+Program+Committee" alt="Typing intro" />
 
